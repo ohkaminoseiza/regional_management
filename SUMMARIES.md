@@ -1,5 +1,6 @@
 # 地域経営ウォッチ — サマリー一覧
 
+- 2026-12-13 「地域価値共創」産官学プラットフォーム開設——不動産業を核とした多主体連携の制度化が地域経営論に問いかけるもの — summaries/2026/2026-12-13-chiiki-value-platform-sankan-gaku.md
 - 2026-12-06 「民間の地域経営主体」の通称公募と第2次発掘開始——制度概念の「市民化」が問う地域経営論の主体論的展開 — summaries/2026/2026-12-06-chiiki-keiei-shutai-tsuusho-boshu.md
 - 2026-11-29 「不動産情報ライブラリ」に内水浸水想定区域データを追加——防災リスク情報の統合化が地域の縮退戦略と土地利用誘導に問いかけるもの — summaries/2026/2026-11-29-fudosanjyoho-naisui-shinsui-riskdata.md
 - 2026-11-22 都市再生特別措置法改正法施行——「固有魅力維持向上区域」と官民協定が地域経営の制度基盤を更新する — summaries/2026/2026-11-22-toshi-saisei-koyu-miryoku-chiiki-keiei.md
