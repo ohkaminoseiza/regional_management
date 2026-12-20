@@ -31,3 +31,4 @@
 - 2026-05-31 「地域価値を共創する不動産業」の制度化——第4回アワード大賞・南砺市アキヤラボに見る空き家起業モデルの政策的意義 — summaries/2026/2026-05-31-akiyalab-fudosan-chiiki-value.md
 - 2026-10-25 「Project PLATEAU」2027年度に向けたRFI#2意見募集開始——都市デジタルツインが「整備期」から「実装・活用期」へ転換する構造的転換点 — summaries/2026/2026-10-25-plateau-rfi2-urban-digital-twin.md
 - 2026-11-01 「TSUNAG認定」に民間緑地認証2種を統合——グリーンインフラ官民ガバナンスの制度革新が地域展開に問いかけるもの — summaries/2026/2026-11-01-tsunag-green-certification-integration.md
+- 2026-12-20 第三次国土形成計画の企画・モニタリング専門委員会（第4回）開催告知——「計画を測り続ける」仕組みと地域経営の評価基盤 — summaries/2026/2026-12-20-kokudo-keisei-monitoring-4th.md
